@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Volunteer Sign Up Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+  }
+  .form-container {
+    background: white;
+    max-width: 400px;
+    width: 100%;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgb(0 0 0 / 0.1);
+  }
+  h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  p.instruction {
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+  label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 6px;
+    font-size: 14px;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="date"],
+  select,
+  textarea,
+  input[type="time"] {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+  .name-group {
+    display: flex;
+    gap: 15px;
+  }
+  .name-group input {
+    flex: 1;
+  }
+  .checkbox-group,
+  .interests-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+  }
+  .checkbox-group label,
+  .interests-group label {
+    font-weight: normal;
+    font-size: 14px;
+  }
+  .checkbox-group input[type="checkbox"],
+  .interests-group input[type="checkbox"] {
+    margin-right: 5px;
+  }
+  .start-end-time {
+    display: flex;
+    gap: 15px;
+  }
+  .start-end-time div {
+    flex: 1;
+  }
+  .agree {
+    margin-top: 15px;
+    font-size: 13px;
+  }
+  .agree input[type="checkbox"] {
+    margin-right: 8px;
+  }
+  button {
+    margin-top: 20px;
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #0056b3;
+  }
+</style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Volunteer Sign Up Form</h2>
+    <p class="instruction">Please fill out the following form to become a volunteer</p>
+    <form>
+      <div class="name-group">
+        <div>
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" required />
+        </div>
+        <div>
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" required />
+        </div>
+      </div>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required />
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" />
+
+      <label for="volunteerRole">Preferred Volunteer Role</label>
+      <select id="volunteerRole" name="volunteerRole" required>
+        <option value="" disabled selected>Select your preferred volunteer role</option>
+        <option value="organizing">Organizing</option>
+        <option value="support">Support</option>
+        <option value="logistics">Logistics</option>
+        <option value="fundraising">Fundraising</option>
+      </select>
+
+      <label>Availability</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox" name="days" value="Monday" /> Monday</label>
+        <label><input type="checkbox" name="days" value="Tuesday" /> Tuesday</label>
+        <label><input type="checkbox" name="days" value="Wednesday" /> Wednesday</label>
+        <label><input type="checkbox" name="days" value="Thursday" /> Thursday</label>
+        <label><input type="checkbox" name="days" value="Friday" /> Friday</label>
+        <label><input type="checkbox" name="days" value="Saturday" /> Saturday</label>
+        <label><input type="checkbox" name="days" value="Sunday" /> Sunday</label>
+      </div>
+
+      <div class="start-end-time">
+        <div>
+          <label for="startTime">Available Start Time</label>
+          <input type="time" id="startTime" name="startTime" />
+        </div>
+        <div>
+          <label for="endTime">Available End Time</label>
+          <input type="time" id="endTime" name="endTime" />
+        </div>
+      </div>
+
+      <label for="skills">Skills and Experience</label>
+      <textarea id="skills" name="skills" rows="4" placeholder="Enter your skills and experience"></textarea>
+      <small>These describe your skills and experiences. For example, would you be comfortable...</small>
+
+      <label>Interests</label>
+      <div class="interests-group">
+        <label><input type="checkbox" name="interests" value="Animals" /> Animals</label>
+        <label><input type="checkbox" name="interests" value="Children" /> Children</label>
+        <label><input type="checkbox" name="interests" value="Elderly" /> Elderly</label>
+        <label><input type="checkbox" name="interests" value="Environment" /> Environment</label>
+        <label><input type="checkbox" name="interests" value="Health" /> Health</label>
+        <label><input type="checkbox" name="interests" value="Homelessness" /> Homelessness</label>
+        <label><input type="checkbox" name="interests" value="Poverty" /> Poverty</label>
+      </div>
+
+      <div class="agree">
+        <label><input type="checkbox" name="agree" required /> I agree to the terms and conditions of the volunteer program.</label>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>

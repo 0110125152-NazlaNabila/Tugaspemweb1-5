@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .registration-form {
+            background: white;
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 350px;
+        }
+
+        .registration-form h2 {
+            margin-bottom: 5px;
+        }
+
+        .registration-form p.description {
+            font-size: 0.9em;
+            color: #555;
+            margin-bottom: 20px;
+        }
+
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .form-row input[type="text"],
+        .form-row input[type="email"],
+        .form-row input[type="tel"] {
+            width: 48%;
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        select {
+            width: 100%;
+            padding: 8px 10px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        label {
+            font-size: 0.9em;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .checkbox-group {
+            margin-bottom: 15px;
+        }
+
+        .checkbox-group label {
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        .terms {
+            margin-bottom: 20px;
+            font-size: 0.85em;
+        }
+
+        .terms label {
+            display: inline-block;
+            margin-left: 5px;
+        }
+
+        button {
+            background: #000;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            width: 100%;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #444;
+        }
+    </style>
+</head>
+<body>
+    <form class="registration-form">
+        <h2>Class Registration Form</h2>
+        <p class="description">Please fill out the form below to register for our class</p>
+
+        <div class="form-row">
+            <input type="text" name="first_name" placeholder="First Name" required>
+            <input type="text" name="last_name" placeholder="Last Name" required>
+        </div>
+
+        <div class="form-row">
+            <input type="email" name="email" placeholder="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+        </div>
+
+        <div class="form-group">
+            <label for="class_level">Class Level</label>
+            <select id="class_level" name="class_level" required>
+                <option value="" disabled selected>Select your class level</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+            </select>
+            <small>Please choose the appropriate level for your experience</small>
+        </div>
+
+        <div class="form-group">
+            <label>Class Days</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="class_days" value="monday"> Monday</label>
+                <label><input type="checkbox" name="class_days" value="tuesday"> Tuesday</label>
+                <label><input type="checkbox" name="class_days" value="wednesday"> Wednesday</label>
+                <label><input type="checkbox" name="class_days" value="thursday"> Thursday</label>
+                <label><input type="checkbox" name="class_days" value="friday"> Friday</label>
+                <label><input type="checkbox" name="class_days" value="saturday"> Saturday</label>
+            </div>
+            <small>Please select the days you are available to attend class</small>
+        </div>
+
+        <div class="terms">
+            <label><input type="checkbox" name="terms" required> I agree to the terms and conditions of the class registration</label>
+        </div>
+
+        <button type="submit">Register Now!</button>
+    </form>
+</body>
+</html>
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Event Registration Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+  .form-container {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 350px;
+  }
+  h2 {
+    margin-top: 0;
+  }
+  p.description {
+    font-size: 13px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="date"],
+  select {
+    width: 100%;
+    padding: 6px 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  .flex-row {
+    display: flex;
+    gap: 10px;
+  }
+  .flex-row > div {
+    flex: 1;
+  }
+  .checkbox-group {
+    margin-top: 10px;
+  }
+  .checkbox-group label {
+    font-weight: normal;
+    margin-right: 15px;
+  }
+  .checkbox-group input[type="checkbox"] {
+    margin-right: 6px;
+  }
+  .terms {
+    margin-top: 15px;
+    font-size: 13px;
+  }
+  .terms input {
+    margin-right: 6px;
+  }
+  button {
+    margin-top: 18px;
+    width: 100%;
+    background-color: #007bff;
+    border: none;
+    padding: 10px 0;
+    color: white;
+    font-size: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #0056b3;
+  }
+</style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Event Registration Form</h2>
+    <p class="description">Please fill out the form below to register for the event.</p>
+
+    <form>
+      <div class="flex-row">
+        <div>
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" name="firstName" placeholder="John" />
+        </div>
+        <div>
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" name="lastName" placeholder="Doe" />
+        </div>
+      </div>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="john.doe@example.com" />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" />
+
+      <div class="flex-row" style="margin-top: 12px;">
+        <div>
+          <label for="country">Country</label>
+          <select id="country" name="country">
+            <option value="" disabled selected>Select Country</option>
+            <option value="usa">USA</option>
+            <option value="indonesia">Indonesia</option>
+            <option value="uk">United Kingdom</option>
+            <!-- Add more countries as needed -->
+          </select>
+        </div>
+
+        <div>
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob" />
+        </div>
+      </div>
+
+      <div class="checkbox-group">
+        <label>T-Shirt Size</label>
+        <label><input type="checkbox" name="tshirtSize" value="small" /> Small</label>
+        <label><input type="checkbox" name="tshirtSize" value="medium" /> Medium</label>
+        <label><input type="checkbox" name="tshirtSize" value="large" /> Large</label>
+        <label><input type="checkbox" name="tshirtSize" value="extraLarge" /> Extra Large</label>
+      </div>
+
+      <h3 style="margin-top:20px; margin-bottom:8px;">Emergency Contact Information</h3>
+      
+      <label for="emergencyName">Emergency Contact Name</label>
+      <input type="text" id="emergencyName" name="emergencyName" placeholder="Jane Smith" />
+
+      <label for="emergencyPhone">Emergency Contact Phone Number</label>
+      <input type="tel" id="emergencyPhone" name="emergencyPhone" placeholder="+1 (555) 123-4567" />
+
+      <div class="terms">
+        <label><input type="checkbox" name="agreeTerms" /> I agree to the terms and conditions of this event.</label>
+      </div>
+
+      <button type="submit">Register Now</button>
+    </form>
+  </div>
+</body>
+</html>

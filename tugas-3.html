@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Membership Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            padding: 50px 0;
+        }
+        .container {
+            background: white;
+            padding: 30px 40px;
+            border-radius: 8px;
+            width: 350px;
+            box-shadow: 0 0 10px rgb(0 0 0 / 0.1);
+        }
+        .container h2 {
+            margin-bottom: 10px;
+        }
+        .container p.description {
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        select,
+        textarea {
+            padding: 8px 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 100%;
+            box-sizing: border-box;
+            resize: vertical;
+        }
+        .row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .row input[type="text"] {
+            flex: 1;
+        }
+        .membership-type, .favorite-sports {
+            margin-bottom: 20px;
+        }
+        .membership-type label,
+        .favorite-sports label {
+            font-weight: normal;
+            margin-right: 15px;
+        }
+        .favorite-sports {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 15px;
+        }
+        .favorite-sports div {
+            flex: 1 1 45%;
+        }
+        textarea {
+            min-height: 60px;
+        }
+        .terms {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        .terms input[type="checkbox"] {
+            margin-right: 8px;
+        }
+        button {
+            background-color: #0d6efd;
+            border: none;
+            color: white;
+            font-weight: 700;
+            padding: 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #0b5ed7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Membership Registration Form</h2>
+        <p class="description">Please fill out the form below to become a member.</p>
+        <form>
+            <div class="row">
+                <div>
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName" name="firstName" placeholder="Enter your first name" />
+                </div>
+                <div>
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" placeholder="Enter your last name" />
+                </div>
+            </div>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email add..." />
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone no..." />
+
+            <label for="address1">Address Line 1</label>
+            <input type="text" id="address1" name="address1" placeholder="Enter your address line 1" />
+
+            <label for="address2">Address Line 2</label>
+            <input type="text" id="address2" name="address2" placeholder="Enter your address line 2" />
+
+            <label for="country">Country</label>
+            <select id="country" name="country">
+                <option>United States of America</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Australia</option>
+                <option>Other</option>
+            </select>
+
+            <div class="membership-type">
+                <label>Membership Type</label><br />
+                <label><input type="radio" name="membershipType" value="Basic" /> Basic</label>
+                <label><input type="radio" name="membershipType" value="Premium" /> Premium</label>
+                <label><input type="radio" name="membershipType" value="Elite" /> Elite</label>
+            </div>
+
+            <div class="favorite-sports">
+                <label>Interests</label><br />
+                <label><input type="checkbox" name="sports" value="Football" /> Football</label>
+                <label><input type="checkbox" name="sports" value="Baseball" /> Baseball</label>
+                <label><input type="checkbox" name="sports" value="Soccer" /> Soccer</label>
+                <label><input type="checkbox" name="sports" value="Basketball" /> Basketball</label>
+                <label><input type="checkbox" name="sports" value="Hockey" /> Hockey</label>
+                <label><input type="checkbox" name="sports" value="Other" /> Other</label>
+            </div>
+
+            <label for="reason">Why do you want to become a member?</label>
+            <textarea id="reason" name="reason" placeholder="Please tell us why you want to join"></textarea>
+
+            <div class="terms">
+                <input type="checkbox" id="agree" name="agree" />
+                <label for="agree">I agree to the terms and conditions.</label>
+            </div>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </div>
+</body>
+</html>
